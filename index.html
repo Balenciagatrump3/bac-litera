@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BAC Litera — Eseuri</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#" aria-label="BAC Litera">
+      <span class="brand-mark">B</span>
+      <span>BAC <b>Litera</b></span>
+    </a>
+
+    <nav class="nav" aria-label="Navigare principală">
+      <button class="nav-item active" data-view="dashboard">
+        <span class="nav-icon">⌂</span><span>Panou</span>
+      </button>
+      <button class="nav-item" data-view="study">
+        <span class="nav-icon">▤</span><span>Eseuri</span>
+      </button>
+      <button class="nav-item" data-view="quiz">
+        <span class="nav-icon">✓</span><span>Teste</span>
+      </button>
+    </nav>
+
+    <div class="sidebar-progress">
+      <div class="progress-head">
+        <span>Progresul meu</span>
+        <strong id="total-progress">0%</strong>
+      </div>
+      <div class="progress-track"><span id="total-progress-bar"></span></div>
+    </div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <button class="mobile-menu" id="mobile-menu" aria-label="Meniu">☰</button>
+      <div class="search-wrap">
+        <span>⌕</span>
+        <input id="global-search" type="search" placeholder="Caută în eseuri..." aria-label="Caută în eseuri">
+        <kbd>Ctrl K</kbd>
+      </div>
+      <div class="top-actions">
+        <button class="icon-button" id="theme-toggle" aria-label="Schimbă tema">◐</button>
+        <div class="avatar">S</div>
+      </div>
+    </header>
+
+    <div class="content" id="app"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
